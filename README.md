@@ -4,7 +4,9 @@ A responsive weather application that allows users to search for a city and view
 
 ## 📸 Preview
 
-![Weather App Preview](images/weather-app-preview.png)
+<p align="center">
+  <img src="images/weather-app-preview.png" width="450" alt="Weather App">
+</p>
 
 ## ✨ Features
 
